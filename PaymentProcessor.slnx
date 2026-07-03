@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PaymentProcessor.App/PaymentProcessor.App.csproj" />
+  <Project Path="PaymentProcessor.Core/PaymentProcessor.Core.csproj" />
+</Solution>
